@@ -19,6 +19,7 @@ import org.noear.solon.expression.Expression;
 
 import java.util.Collections;
 import java.util.Map;
+import java.util.Properties;
 import java.util.function.Function;
 
 /**
@@ -62,7 +63,7 @@ public interface SnEL {
      * @param cached  是否带编译缓存
      */
     static Object eval(String expr, Map context, boolean cached) {
-        return eval(expr, context::get, cached);
+        return eval(expr, MapContexts.of(context), cached);
     }
 
 
@@ -135,7 +136,7 @@ public interface SnEL {
      * @param cached  是否带编译缓存
      */
     static String evalTmpl(String expr, Map context, boolean cached) {
-        return evalTmpl(expr, context::get, cached);
+        return evalTmpl(expr, MapContexts.of(context), cached);
     }
 
 

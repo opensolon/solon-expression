@@ -1,6 +1,9 @@
 
+### v4.2.0
 
-## v4.0.0
+* 优化 `solon-expression` Map 上下文适配器，Properties 系按 getProperty 取值并回退 Map#get 以支持宽松键匹配
+
+### v4.0.0
 
 * 移除 solon-expression StandardContext 类
 
